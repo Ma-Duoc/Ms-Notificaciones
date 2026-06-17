@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.notificationservice.Factory.NotificationFactoryTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in com.example.notificationservice.Factory.NotificationFactoryTest
