@@ -36,7 +36,7 @@ jobs:
         uses: aws-actions/amazon-ecr-login@v2
 
       - name: Construir y publicar imagen Docker
-        uses: docker/build-push-action@v7
+        uses: docker/build-push-action@v7 
         with:
           context: .
           push: true
